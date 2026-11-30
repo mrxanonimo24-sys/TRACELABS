@@ -1,0 +1,6 @@
+{
+  "name": "TRACE/LAB",
+  "description": "Leitor e triagem local de arquivos .txt e .log com integração Google Drive API e suporte PWA instalável para Android e iOS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
